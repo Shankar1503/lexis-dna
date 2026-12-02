@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEXIS DNA — Legal Document Clause & Cascading Risk Graph Analyzer</title>
+  <meta name="description"
+    content="Advanced Legal Intelligence & Clause Cascading Risk Engine. Upload documents, detect linked clauses, simulate breach failures, and analyze DNA double-helix dependency graphs in real-time.">
+
+  <!-- Favicon & Web Manifest -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#6366f1">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/payments.css">
+</head>
+
+<body>
+
+  <!-- Ambient Light Orbs & Grid Overlay -->
+  <div class="ambient-background" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Mouse Spotlight Glow Follower -->
+  <div class="mouse-spotlight" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       1. Navigation Bar
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo" aria-label="Lexis DNA Home">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+        </div>
+        <span>LEXIS DNA 🧬</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#workbench" class="nav-link">Clause Workbench</a></li>
+          <li><a href="#dna-section" class="nav-link">DNA Visualizer</a></li>
+          <li><a href="#features" class="nav-link">Engine Capabilities</a></li>
+        </ul>
+      </nav>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button id="btn-open-doc-parser" class="btn btn-secondary btn-console-trigger" title="Upload or Paste Contract">
+          <span>📁 Upload / Paste Contract</span>
+        </button>
+
+        <button id="btn-clear-document" class="btn btn-secondary btn-outline-danger" title="Clear Past Content & Reset to New Document">
+          <span>🗑️ Clear Document</span>
+        </button>
+
+        <button id="btn-reset-simulation" class="btn btn-primary btn-shimmer" title="Reset Failure Simulation">
+          <span>⚡ Clear Breach Simulation</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================================
+         2. Hero Section
+         ======================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="announcement-badge">
+              <span class="badge-pulse"></span>
+              <span>LEXIS DNA 3.0 Cascading Breach Simulator</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="word">Legal</span>
+              <span class="word text-gradient">Clause</span>
+              <span class="word">Dependency</span>
+              <span class="word">&amp;</span>
+              <span class="word text-shimmer">Cascading</span>
+              <span class="word">Risk</span>
+              <span class="word">Engine.</span>
+            </h1>
+
+            <p class="hero-description">
+              Upload or paste your legal documents to automatically extract clause linkages, quantify cross-contract dependencies, simulate broken clause breaches, and visualize real-time DNA double-helix risk graphs.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#workbench" class="btn btn-primary btn-shimmer">
+                <span>Explore Workbench</span>
+                <svg class="arrow-right" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+
+              <button class="btn btn-secondary" id="hero-btn-upload">
+                <span>📁 Upload Custom Doc</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Visual Badge Box -->
+          <div class="hero-visual-stage">
+            <div class="hero-main-card tilt-card">
+              <div class="card-topbar">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="status-pill">
+                  <span class="pulse-dot"></span>
+                  DNA Cascade Engine Active
+                </div>
+              </div>
+
+              <div class="mockup-canvas">
+                <div class="canvas-preview-header">
+                  <span style="font-size: 0.85rem; font-weight: 600; color: #a5b4fc; font-family: var(--font-mono);">
+                    // lexis.dna.simulateBreach("A-3.2")
+                  </span>
+                  <span style="font-size: 0.78rem; color: #34d399; font-weight: 600;">Graph Synced</span>
+                </div>
+
+                <div class="canvas-metrics" style="grid-template-columns: repeat(3, 1fr); margin-top: 1rem;">
+                  <div class="metric-box">
+                    <div class="metric-label">Cross-Document Links</div>
+                    <div class="metric-val" style="color: #38bdf8;">14 Active</div>
+                  </div>
+                  <div class="metric-box">
+                    <div class="metric-label">Breach Cascade Depth</div>
+                    <div class="metric-val" style="color: #f59e0b;">3 Levels</div>
+                  </div>
+                  <div class="metric-box">
+                    <div class="metric-label">Contract Risk Score</div>
+                    <div class="metric-val" style="color: #ef4444;">85 / 100</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         3. MAIN SPLIT WORKBENCH & DNA GRAPH PANEL (Right Side)
+         ======================================================================== -->
+    <section id="workbench" class="workbench-section">
+      <div class="container-fluid" style="padding: 0 2rem;">
+        
+        <!-- Section Header -->
+        <div class="section-header reveal reveal-fade-up" style="margin-bottom: 2rem;">
+          <span class="section-tag">Interactive Clause &amp; Risk Workbench</span>
+          <h2 class="section-title">Contract Linkage &amp; Cascading Failure Analyzer</h2>
+          <p class="section-subtitle" id="preset-subtitle">
+            Click any clause's "Simulate Failure" button to test cascading downstream breaches across contract strands and inspect the interactive DNA graph on the right.
+          </p>
+        </div>
+
+        <!-- Telemetry & Risk Header Cards -->
+        <div class="telemetry-bar-grid reveal reveal-fade-up">
+          <div class="telemetry-card">
+            <div class="telemetry-icon purple">📑</div>
+            <div>
+              <div class="telemetry-label">Total Indexed Clauses</div>
+              <div class="telemetry-value" id="metric-total-clauses">12</div>
+            </div>
+          </div>
+
+          <div class="telemetry-card">
+            <div class="telemetry-icon cyan">🔗</div>
+            <div>
+              <div class="telemetry-label">Active Linkages</div>
+              <div class="telemetry-value" id="metric-total-links">14</div>
+            </div>
+          </div>
+
+          <div class="telemetry-card">
+            <div class="telemetry-icon amber">⚡</div>
+            <div>
+              <div class="telemetry-label">Breach Cascade Impact</div>
+              <div class="telemetry-value" id="metric-impacted-count">0 Broken ➔ 0 Affected</div>
+            </div>
+          </div>
+
+          <div class="telemetry-card">
+            <div class="telemetry-icon red">🛡️</div>
+            <div>
+              <div class="telemetry-label">Contract Risk Score</div>
+              <div class="telemetry-value-row">
+                <span class="telemetry-value" id="metric-risk-score">20 / 100</span>
+                <span id="metric-risk-level" class="risk-badge risk-low">LOW RISK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cascading Impact Banner -->
+        <div id="cascade-impact-banner" class="cascade-alert-banner" style="display: none;"></div>
+
+        <!-- Preset Picker & Filter Bar -->
+        <div class="workbench-controls-bar reveal reveal-fade-up">
+          <div class="controls-left">
+            <span class="control-group-title">Select Dataset / Preset:</span>
+            <div class="preset-picker-group">
+              <button class="preset-picker-btn active" data-preset="msa_vs_sla">
+                <span>Enterprise MSA vs SLA</span>
+              </button>
+              <button class="preset-picker-btn" data-preset="saas_enterprise">
+                <span>SaaS Enterprise Subscription</span>
+              </button>
+              <button class="preset-picker-btn" data-preset="loan_facility">
+                <span>Debt Loan &amp; Guarantee</span>
+              </button>
+            </div>
+            <button id="btn-workbench-clear-doc" class="btn btn-sm btn-outline-danger" title="Delete all past content and start with a new document">
+              <span>🗑️ Clear Document</span>
+            </button>
+          </div>
+
+          <div class="controls-right">
+            <div class="filter-pills-group">
+              <button class="filter-pill-btn active" data-filter="all">All Clauses</button>
+              <button class="filter-pill-btn" data-filter="broken">Broken / Affected</button>
+              <button class="filter-pill-btn" data-filter="linked">Linked Only</button>
+              <button class="filter-pill-btn" data-filter="conflict">Conflicts</button>
+            </div>
+            <input type="text" id="clause-search-input" class="search-input-field" placeholder="Search clause text or section...">
+          </div>
+        </div>
+
+        <!-- Main Workbench Split Layout (Left: Clause Cards, Right: DNA Helix Visualizer) -->
+        <div class="workbench-split-grid" id="dna-section">
+          
+          <!-- LEFT COLUMN: Clause Comparator & Failure Trigger Cards -->
+          <div class="workbench-left-panel">
+            
+            <!-- Document Headers -->
+            <div class="doc-split-headers">
+              <div class="doc-header-box doc-a-header">
+                <div>
+                  <h3 id="title-doc-a" class="doc-title-text">Master Services Agreement (MSA v4.2)</h3>
+                  <span id="badge-doc-a" class="doc-badge-tag">Primary Contract • 6 Clauses</span>
+                </div>
+              </div>
+
+              <div class="doc-header-box doc-b-header">
+                <div>
+                  <h3 id="title-doc-b" class="doc-title-text">Service Level Agreement (SLA Schedule B)</h3>
+                  <span id="badge-doc-b" class="doc-badge-tag">Operational Schedule • 6 Clauses</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Side-by-Side Clause List -->
+            <div class="clause-columns-container">
+              <div class="clause-column" id="clauses-list-a"></div>
+              <div class="clause-column" id="clauses-list-b"></div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN: DNA Helix Graph Style Sidebar ("grp of dna graph style in right side") -->
+          <div class="workbench-right-sidebar">
+            <div class="dna-visualizer-card sticky-sidebar-card">
+              
+              <!-- DNA Graph Top Bar -->
+              <div class="dna-card-header">
+                <div class="dna-title-box">
+                  <span class="dna-icon-pulse">🧬</span>
+                  <div>
+                    <h3 class="dna-card-title">Document DNA Helix Graph</h3>
+                    <p class="dna-card-sub">Interactive Double-Helix Dependency Visualizer</p>
+                  </div>
+                </div>
+
+                <div class="dna-controls-group">
+                  <button id="btn-dna-conflict-link" class="badge-conflict-toggle" title="Click to isolate &amp; highlight Clause-Conflict Links">
+                    <span>⚡ <strong id="dna-conflict-count">2</strong> Conflict Links</span>
+                  </button>
+                  <div class="btn-group-sm">
+                    <button class="btn-view-mode active" data-mode="helix" title="DNA Double Helix View">🧬 Helix</button>
+                    <button class="btn-view-mode" data-mode="network" title="Network Force View">🕸️ Network</button>
+                    <button class="btn-view-mode" data-mode="matrix" title="Dependency Matrix View">📊 Matrix</button>
+                  </div>
+                  <button id="btn-toggle-rotation" class="btn btn-sm btn-secondary" title="Toggle DNA Rotation">
+                    <span>⏸ Pause Rotation</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- HTML5 Canvas Container for DNA Double-Helix Graph -->
+              <div class="canvas-wrapper">
+                <canvas id="dna-helix-canvas"></canvas>
+              </div>
+
+              <!-- DNA Graph Interactive Legend -->
+              <div class="dna-graph-legend">
+                <div class="legend-item">
+                  <span class="legend-dot green"></span>
+                  <span>Harmonious / Intact</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot red pulse"></span>
+                  <span>Clause-Conflict Link (⚡)</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot amber pulse"></span>
+                  <span>Cascade Affected</span>
+                </div>
+                <div class="legend-item">
+                  <span class="legend-dot cyan"></span>
+                  <span>Dependency Strand</span>
+                </div>
+              </div>
+
+              <div class="dna-footer-hint">
+                💡 <strong>Tip:</strong> Hover or click any node on the DNA double helix to highlight linked clause pairs or trigger breach simulations directly on the graph!
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         4. Capabilities & Engine Features
+         ======================================================================== -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header reveal reveal-fade-up">
+          <span class="section-tag">Engine Features</span>
+          <h2 class="section-title">Automated Contract Intelligence</h2>
+          <p class="section-subtitle">
+            Built for enterprise legal teams, risk officers, and contract managers who need instant visibility into clause linkage risks.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="glass-panel bento-card bento-col-4 tilt-card reveal reveal-fade-up">
+            <div class="tilt-card-content">
+              <div class="bento-icon-wrapper">🧬</div>
+              <h3 class="bento-title">DNA Double-Helix Mapping</h3>
+              <p class="bento-desc">Visually pairs clauses across contract instruments using hydrogen-bond style dependency rungs.</p>
+            </div>
+          </div>
+
+          <div class="glass-panel bento-card bento-col-4 tilt-card reveal reveal-fade-up delay-100">
+            <div class="tilt-card-content">
+              <div class="bento-icon-wrapper" style="color: #ef4444;">💥</div>
+              <h3 class="bento-title">Cascading Breach Simulator</h3>
+              <p class="bento-desc">Simulate invalidation or breach of any single clause to compute downstream cascade failure impact.</p>
+            </div>
+          </div>
+
+          <div class="glass-panel bento-card bento-col-4 tilt-card reveal reveal-fade-up delay-200">
+            <div class="tilt-card-content">
+              <div class="bento-icon-wrapper" style="color: #06b6d4;">📁</div>
+              <h3 class="bento-title">Document Upload &amp; Parser</h3>
+              <p class="bento-desc">Upload PDF, TXT, or DOCX contract text to extract section references and auto-build graph linkages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       5. Document Upload & Text Parser Modal
+       ======================================================================== -->
+  <div id="app-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 id="modal-title-text" class="modal-title">Upload or Paste Document for Linkage Analysis</h3>
+        <button id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-dynamic-content" class="modal-body">
+        
+        <div class="modal-upload-box">
+          <label for="doc-file-upload" class="upload-dropzone">
+            <div class="upload-icon">📁</div>
+            <div class="upload-title">Choose file or drag &amp; drop document</div>
+            <div class="upload-sub">Supports .txt, .pdf, .docx, .json contract text</div>
+            <input type="file" id="doc-file-upload" accept=".txt,.json,.doc,.docx,.pdf">
+          </label>
+        </div>
+
+        <div style="margin: 0.85rem 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
+          <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Or load a sample contract:</span>
+          <div style="display: flex; gap: 0.4rem;">
+            <button type="button" class="btn btn-sm btn-secondary btn-sample-contract" data-sample="sla">Sample SLA</button>
+            <button type="button" class="btn btn-sm btn-secondary btn-sample-contract" data-sample="msa">Sample MSA</button>
+            <button type="button" class="btn btn-sm btn-secondary btn-sample-contract" data-sample="loan">Sample Loan</button>
+          </div>
+        </div>
+
+        <textarea id="custom-doc-textarea" class="custom-textarea" rows="7" placeholder="Paste contract text here... (e.g. Section 1. Scope of Services, Section 2. Payment Default, Section 3. Termination for Breach...)"></textarea>
+
+        <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <button id="btn-modal-clear-all" type="button" class="btn btn-sm btn-outline-danger" title="Clear text and delete past uploaded document">
+            <span>🗑️ Clear / Delete Past Content</span>
+          </button>
+          <button id="btn-parse-custom-text" class="btn btn-primary btn-shimmer">
+            <span>Analyze &amp; Extract Linkages</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- PDF.js for client-side PDF text extraction -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+  </script>
+
+  <script src="js/clause-data.js"></script>
+  <script src="js/dna-graph.js"></script>
+  <script src="js/clause-analyzer.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/backend-api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

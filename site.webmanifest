@@ -1,0 +1,15 @@
+{
+  "name": "Aetheria Spatial Intelligence Platform",
+  "short_name": "Aetheria",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070913",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

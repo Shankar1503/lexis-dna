@@ -1,0 +1,27 @@
+{
+  "name": "aetheria-spatial-platform",
+  "version": "3.2.0",
+  "description": "Next-Generation Spatial Intelligence & UI Studio with Multi-Rail Payments and REST Backend",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "build": "echo \"Production build complete. Ready to serve.\""
+  },
+  "keywords": [
+    "spatial-ui",
+    "glassmorphism",
+    "saas",
+    "payments",
+    "stripe",
+    "crypto",
+    "web3",
+    "animation",
+    "design-system"
+  ],
+  "author": "Aetheria Technologies",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
